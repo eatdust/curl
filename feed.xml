@@ -1,4 +1,44 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://curl.group/feed.xml" rel="self" type="application/atom+xml" /><link href="https://curl.group/" rel="alternate" type="text/html" /><updated>2026-11-23T17:52:49+01:00</updated><id>https://curl.group/feed.xml</id><title type="html">CURL</title><subtitle>Research Group</subtitle><author><name>Chris Ringeval</name></author><entry><title type="html">Stochastic constant-roll inflation beyond the hilltop</title><link href="https://curl.group/news/2026/11/23/2606.09690.html" rel="alternate" type="text/html" title="Stochastic constant-roll inflation beyond the hilltop" /><published>2026-11-23T08:00:00+01:00</published><updated>2026-11-23T08:00:00+01:00</updated><id>https://curl.group/news/2026/11/23/2606.09690</id><content type="html" xml:base="https://curl.group/news/2026/11/23/2606.09690.html"><![CDATA[<p><a href="/members/tomberg.html"><strong>Eemeli</strong></a> exploits spectral methods to solve
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://curl.group/feed.xml" rel="self" type="application/atom+xml" /><link href="https://curl.group/" rel="alternate" type="text/html" /><updated>2026-12-04T15:28:52+01:00</updated><id>https://curl.group/feed.xml</id><title type="html">CURL</title><subtitle>Research Group</subtitle><author><name>Chris Ringeval</name></author><entry><title type="html">Closing the sky curtains</title><link href="https://curl.group/outreach/2026/12/02/IAUODC.html" rel="alternate" type="text/html" title="Closing the sky curtains" /><published>2026-12-02T08:00:00+01:00</published><updated>2026-12-02T08:00:00+01:00</updated><id>https://curl.group/outreach/2026/12/02/IAUODC</id><content type="html" xml:base="https://curl.group/outreach/2026/12/02/IAUODC.html"><![CDATA[<p>The <a href="https://iau.org"><strong>International Astronomical Union (IAU)</strong></a>
+has released an official statement denouncing the catastrophic
+environmental consequences associated with the recent approuval of
+having a million satellites in Earth orbit. Humanity is stitching a
+web of steel, closing our sole windows onto the universe.</p>
+
+<p>More information there:</p>
+
+<p><a href="https://iau.org/IAU/News/PR2026/1-million-satellites.aspx"><strong>1 Million Satellites a Threat to Astronomy</strong></a></p>
+
+<p>The IAU is the world’s largest professional body for astronomers,
+briging together more than 10000 researchers working in various
+disciplines, including Cosmology. This official statement alerts
+humanity to the irreversible environmental damage that will result
+from flooding orbit with an unreasonable number of satellites.</p>
+
+<hr />
+
+<p><a href="(https://arxiv.org/abs/2507.00107)">Recent studies</a> show that most
+launched satellites are brighter than
+<a href="https://en.wikipedia.org/wiki/Apparent_magnitude"><strong>magnitude</strong></a> 6 (a
+limit they were supposed not to exceed to remain barely visible to
+naked eyes), which affects even non-professional stargazers. As of
+today, there are about 16000 satellites in orbit and the image below
+was taken with a small, non-professional, 50cm telescope:</p>
+
+<p><img src="/assets/images/iauodc/ngc5982_starlink_pollution.jpg" alt="ngc5982" title="Satellite pollution" /></p>
+
+<p>A million satellites would redraw the map of the night sky. We would
+look up to find hundreds, and sometimes thousands, of artificial
+lights competing with the cosmos. For the first time, <a href="https://www.eso.org/public/news/eso2607/"><strong>the machines
+could outnumber the
+stars</strong></a>. The cost is not
+just visual, nor confined to space sciences. This press release warns
+of a deeper environmental toll: a sky choked with debris, the threat
+of uncontrolled re-entry, a chemically altered atmosphere, and the
+unknown tragedy awaiting wildlife when the stillness of their guiding
+stars is replaced by a chaotic dance of moving bright dots.</p>
+
+<p>Our ancestors left us a polluted planet. We are leaving our children a
+broken sky.</p>]]></content><author><name>Chris Ringeval</name></author><category term="Outreach" /><summary type="html"><![CDATA[The International Astronomical Union (IAU) has released an official statement denouncing the catastrophic environmental consequences associated with the recent approuval of having a million satellites in Earth orbit. Humanity is stitching a web of steel, closing our sole windows onto the universe.]]></summary></entry><entry><title type="html">Stochastic constant-roll inflation beyond the hilltop</title><link href="https://curl.group/news/2026/11/23/2606.09690.html" rel="alternate" type="text/html" title="Stochastic constant-roll inflation beyond the hilltop" /><published>2026-11-23T08:00:00+01:00</published><updated>2026-11-23T08:00:00+01:00</updated><id>https://curl.group/news/2026/11/23/2606.09690</id><content type="html" xml:base="https://curl.group/news/2026/11/23/2606.09690.html"><![CDATA[<p><a href="/members/tomberg.html"><strong>Eemeli</strong></a> exploits spectral methods to solve
 a stochastic inflation model in which the field goes over a hilltop
 potential and tunnel back to an exit boundary. For such a
 configuration, the mean value of the lifetime fails to properly
@@ -404,33 +444,4 @@ constraints on scalar-tensor gravity through a unified post-Newtonian
 treatment, deriving the effective scalar mass, gravitational coupling, and
 the PPN parameters γ and β. Together, these results show how observations
 across cosmic history can probe not only deviations from General
-Relativity, but also the variational formulation of gravity itself.</em></p>]]></content><author><name>Chris Ringeval</name></author><category term="News" /><summary type="html"><![CDATA[The next cosmology seminar takes place on Friday 22th of May, room E349 at 2:00pm. We will have the pleasure to listen to Samuel Sánchez López from the Institut d’Astrophysique de Paris (IAP, France).]]></summary></entry><entry><title type="html">Cosmology Seminar</title><link href="https://curl.group/news/2026/03/09/seminar.html" rel="alternate" type="text/html" title="Cosmology Seminar" /><published>2026-03-09T08:00:00+01:00</published><updated>2026-03-09T08:00:00+01:00</updated><id>https://curl.group/news/2026/03/09/seminar</id><content type="html" xml:base="https://curl.group/news/2026/03/09/seminar.html"><![CDATA[<p>The next cosmology seminar takes place on <strong>Friday 13th</strong> of March,
-<strong>room E349</strong> at <strong>2:00pm</strong>. We will have the pleasure to listen to
-<strong>Pierre Auclair</strong> from the Institut d’Astrophysique de Paris (IAP, France).</p>
-
-<p>At 2:00pm, room E349, <strong>Pierre Auclair</strong> will be talking about</p>
-
-<h3 id="excursion-set-for-primordial-black-holes-white-noise-and-moving-barrier">Excursion-set for Primordial Black Holes: white noise and moving barrier</h3>
-
-<p><em>I will introduce pedagogically the Excursion-Set formalism, a
-framework in which the mass distribution of primordial black holes
-(PBHs) is derived from the first-passage time of a random walk
-describing the density contrast as the coarse-graining scale varies.
-In particular, I will address in detail two recent criticisms/remarks
-that have been raised about this approach. First, it was argued that
-the random walks are subject to colored (i.e. correlated over time)
-noise, making the first-passage-time problem cumbersome. We show that
-this arises from an incorrect separation of drift and noise when
-sampling on the Hubble-crossing surface: if Fourier modes are
-uncorrelated, the noise is strictly white. Moreover, sampling along
-the Hubble-crossing surface precludes using the density dispersion as
-a time variable, explaining the reported pathologies. Sampling instead
-on a synchronous surface removes both issues. This requires solving a
-first-passage-time problem with a moving barrier, for which we provide
-an efficient numerical framework. Second, it was suggested that
-cloud-in-cloud (i.e. that large black holes may engulf smaller ones)
-is irrelevant for PBHs and that the excursion set is therefore not
-needed. While valid for widely separated scales, this statement fails
-for broad power spectra with enhanced continua of modes. We further
-show that Press-Schechter estimates neglecting boundary evolution can
-break down even without cloud-in-cloud effects (missing reference).</em></p>]]></content><author><name>Chris Ringeval</name></author><category term="News" /><summary type="html"><![CDATA[The next cosmology seminar takes place on Friday 13th of March, room E349 at 2:00pm. We will have the pleasure to listen to Pierre Auclair from the Institut d’Astrophysique de Paris (IAP, France).]]></summary></entry></feed>
+Relativity, but also the variational formulation of gravity itself.</em></p>]]></content><author><name>Chris Ringeval</name></author><category term="News" /><summary type="html"><![CDATA[The next cosmology seminar takes place on Friday 22th of May, room E349 at 2:00pm. We will have the pleasure to listen to Samuel Sánchez López from the Institut d’Astrophysique de Paris (IAP, France).]]></summary></entry></feed>
