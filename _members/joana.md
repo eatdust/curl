@@ -7,14 +7,14 @@ from: 2019, January 01
 to: 2023, January 31
 office: E354
 phone: +32 10 47 3155
-email: cjoana@proton.me
+email: joana@hainanu.edu.cn
 homepage: https://cjoana.github.io
 image: /assets/images/people/joana.png
 orientation: portrait
 bibfile: joana
 bibname: "Joana, Cristian"
 position: "Associate Professor"
-location: Hainan University (China)
+location: Center for Theoretical Physics, Hainan University (China)
 ---
 
 I am involved in the use and development of numerical relativity tools
