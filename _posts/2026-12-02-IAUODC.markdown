@@ -6,7 +6,7 @@ date: 2026-12-02 08:00:00 +0100
 ---
 
 The [**International Astronomical Union (IAU)**](https://iau.org)
-releases an official statement denouncing the catastrophic
+has released an official statement denouncing the catastrophic
 environmental consequences associated with the recent approuval of
 having a million satellites in Earth orbit. Humanity is stitching a
 web of steel, closing our sole windows onto the universe.
@@ -27,15 +27,15 @@ from flooding orbit with an unreasonable number of satellites.
 launched satellites are brighter than
 [**magnitude**](https://en.wikipedia.org/wiki/Apparent_magnitude) 6 (a
 limit they were supposed not to exceed to remain barely visible to
-naked eyes), which affects even non-professional stargazers. The image
-below was taken with a small 50cm telescope over two hours of
-exposure:
+naked eyes), which affects even non-professional stargazers. As of
+today, there are about 16000 satellites in orbit and the image below
+was taken with a small, non-professional, 50cm telescope:
 
 ![ngc5982](/assets/images/iauodc/ngc5982_starlink_pollution.jpg "Satellite pollution")
 
 A million satellites would redraw the map of the night sky. We would
 look up to find hundreds, and sometimes thousands, of artificial
-lights competing with the cosmos; for the first time, [**the machines
+lights competing with the cosmos. For the first time, [**the machines
 could outnumber the
 stars**](https://www.eso.org/public/news/eso2607/). The cost is not
 just visual, nor confined to space sciences. This press release warns
