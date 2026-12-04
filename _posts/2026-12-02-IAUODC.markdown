@@ -2,7 +2,7 @@
 layout: post
 title: Closing the sky curtains
 category: Outreach
-date: 2026-02-12 08:00:00 +0100
+date: 2026-12-02 08:00:00 +0100
 ---
 
 The [**International Astronomical Union (IAU)**](https://iau.org)
