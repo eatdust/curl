@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://curl.group/feed.xml" rel="self" type="application/atom+xml" /><link href="https://curl.group/" rel="alternate" type="text/html" /><updated>2026-12-04T15:28:52+01:00</updated><id>https://curl.group/feed.xml</id><title type="html">CURL</title><subtitle>Research Group</subtitle><author><name>Chris Ringeval</name></author><entry><title type="html">Closing the sky curtains</title><link href="https://curl.group/outreach/2026/12/02/IAUODC.html" rel="alternate" type="text/html" title="Closing the sky curtains" /><published>2026-12-02T08:00:00+01:00</published><updated>2026-12-02T08:00:00+01:00</updated><id>https://curl.group/outreach/2026/12/02/IAUODC</id><content type="html" xml:base="https://curl.group/outreach/2026/12/02/IAUODC.html"><![CDATA[<p>The <a href="https://iau.org"><strong>International Astronomical Union (IAU)</strong></a>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://curl.group/feed.xml" rel="self" type="application/atom+xml" /><link href="https://curl.group/" rel="alternate" type="text/html" /><updated>2026-12-04T23:45:50+01:00</updated><id>https://curl.group/feed.xml</id><title type="html">CURL</title><subtitle>Research Group</subtitle><author><name>Chris Ringeval</name></author><entry><title type="html">Closing the sky curtains</title><link href="https://curl.group/outreach/2026/12/02/IAUODC.html" rel="alternate" type="text/html" title="Closing the sky curtains" /><published>2026-12-02T08:00:00+01:00</published><updated>2026-12-02T08:00:00+01:00</updated><id>https://curl.group/outreach/2026/12/02/IAUODC</id><content type="html" xml:base="https://curl.group/outreach/2026/12/02/IAUODC.html"><![CDATA[<p>The <a href="https://iau.org"><strong>International Astronomical Union (IAU)</strong></a>
 has released an official statement denouncing the catastrophic
 environmental consequences associated with the recent approuval of
 having a million satellites in Earth orbit. Humanity is stitching a
@@ -9,7 +9,7 @@ web of steel, closing our sole windows onto the universe.</p>
 <p><a href="https://iau.org/IAU/News/PR2026/1-million-satellites.aspx"><strong>1 Million Satellites a Threat to Astronomy</strong></a></p>
 
 <p>The IAU is the world’s largest professional body for astronomers,
-briging together more than 10000 researchers working in various
+bringing together more than 10000 researchers working in various
 disciplines, including Cosmology. This official statement alerts
 humanity to the irreversible environmental damage that will result
 from flooding orbit with an unreasonable number of satellites.</p>
@@ -21,8 +21,9 @@ launched satellites are brighter than
 <a href="https://en.wikipedia.org/wiki/Apparent_magnitude"><strong>magnitude</strong></a> 6 (a
 limit they were supposed not to exceed to remain barely visible to
 naked eyes), which affects even non-professional stargazers. As of
-today, there are about 16000 satellites in orbit and the image below
-was taken with a small, non-professional, 50cm telescope:</p>
+today, there are about 16000 satellites disrupting astronomical
+observations. The damages are visible even on a small 50cm telescope,
+as illustrated by this image:</p>
 
 <p><img src="/assets/images/iauodc/ngc5982_starlink_pollution.jpg" alt="ngc5982" title="Satellite pollution" /></p>
 
@@ -31,11 +32,12 @@ look up to find hundreds, and sometimes thousands, of artificial
 lights competing with the cosmos. For the first time, <a href="https://www.eso.org/public/news/eso2607/"><strong>the machines
 could outnumber the
 stars</strong></a>. The cost is not
-just visual, nor confined to space sciences. This press release warns
-of a deeper environmental toll: a sky choked with debris, the threat
-of uncontrolled re-entry, a chemically altered atmosphere, and the
-unknown tragedy awaiting wildlife when the stillness of their guiding
-stars is replaced by a chaotic dance of moving bright dots.</p>
+just visual, nor confined to space sciences and stargazers. This press
+release warns of a deeper environmental toll: a sky choked with
+debris, the threat of uncontrolled re-entry, a chemically altered
+atmosphere, and the unknown tragedy awaiting wildlife when the
+stillness of their guiding stars is replaced by a chaotic dance of
+moving bright dots.</p>
 
 <p>Our ancestors left us a polluted planet. We are leaving our children a
 broken sky.</p>]]></content><author><name>Chris Ringeval</name></author><category term="Outreach" /><summary type="html"><![CDATA[The International Astronomical Union (IAU) has released an official statement denouncing the catastrophic environmental consequences associated with the recent approuval of having a million satellites in Earth orbit. Humanity is stitching a web of steel, closing our sole windows onto the universe.]]></summary></entry><entry><title type="html">Stochastic constant-roll inflation beyond the hilltop</title><link href="https://curl.group/news/2026/11/23/2606.09690.html" rel="alternate" type="text/html" title="Stochastic constant-roll inflation beyond the hilltop" /><published>2026-11-23T08:00:00+01:00</published><updated>2026-11-23T08:00:00+01:00</updated><id>https://curl.group/news/2026/11/23/2606.09690</id><content type="html" xml:base="https://curl.group/news/2026/11/23/2606.09690.html"><![CDATA[<p><a href="/members/tomberg.html"><strong>Eemeli</strong></a> exploits spectral methods to solve
