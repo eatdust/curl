@@ -1,0 +1,48 @@
+---
+layout: post
+title: Closing the sky curtains
+category: Outreach
+date: 2026-02-12 08:00:00 +0100
+---
+
+The [**International Astronomical Union (IAU)**](https://iau.org)
+releases an official statement denouncing the catastrophic
+environmental consequences associated with the recent approuval of
+having a million satellites in Earth orbit. Humanity is stitching a
+web of steel, closing our sole windows onto the universe.
+
+More information there:
+
+[**1 Million Satellites a Threat to Astronomy**](https://iau.org/IAU/News/PR2026/1-million-satellites.aspx)
+
+The IAU is the world’s largest professional body for astronomers,
+briging together more than 10000 researchers working in various
+disciplines, including Cosmology. This official statement alerts
+humanity to the irreversible environmental damage that will result
+from flooding orbit with an unreasonable number of satellites.
+
+---
+
+[Recent studies]((https://arxiv.org/abs/2507.00107)) show that most
+launched satellites are brighter than
+[**magnitude**](https://en.wikipedia.org/wiki/Apparent_magnitude) 6 (a
+limit they were supposed not to exceed to remain barely visible to
+naked eyes), which affects even non-professional stargazers. The image
+below was taken with a small 50cm telescope over two hours of
+exposure:
+
+![ngc5982](/assets/images/iauodc/ngc5982_starlink_pollution.jpg "Satellite pollution")
+
+A million satellites would redraw the map of the night sky. We would
+look up to find hundreds, and sometimes thousands, of artificial
+lights competing with the cosmos; for the first time, [**the machines
+could outnumber the
+stars**](https://www.eso.org/public/news/eso2607/). The cost is not
+just visual, nor confined to space sciences. This press release warns
+of a deeper environmental toll: a sky choked with debris, the threat
+of uncontrolled re-entry, a chemically altered atmosphere, and the
+unknown tragedy awaiting wildlife when the stillness of their guiding
+stars is replaced by a chaotic dance of moving bright dots.
+
+Our ancestors left us a polluted planet. We are leaving our children a
+broken sky.
